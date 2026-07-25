@@ -1,0 +1,67 @@
+[DEFAULT]
+# PAPER_SIZE: A two-element list representing the width and height of the SVG viewbox (e.g., [width, height]).
+PAPER_SIZE = [1600, 1600]
+
+# OUTPUT_DIR: Directory where the generated SVG files will be saved
+OUTPUT_DIR = "output"
+
+# SEED: fixed seed for reproducibility. If empty, a random seed is used.
+SEED = ""
+
+##### COMPLEXITY
+
+# NUMBER_OF_LINES: how many integration seeds per fold
+NUMBER_OF_LINES = 75
+
+# SHAPE SIZE limits (for predefined shapes)
+MIN_SHAPE_SIZE = 50.0
+MAX_SHAPE_SIZE = 100.0
+
+# EXCLUDED_SHAPES: List of shapes to exclude (e.g., ["square", "circle"])
+EXCLUDED_SHAPES = ["spiral"]
+
+# OPTIMISATION_TOLERANCE: higher values simplify paths more aggressively (default 2.5)
+OPTIMISATION_TOLERANCE = 25.0
+
+# CLOSE_PATHS: If true, paths will connect their end point back to their start point
+CLOSE_PATHS = false
+
+# SYMMETRY_FOLDS: Number of times the shapes are rotated/reflected around the center (kaleidoscopic)
+SYMMETRY_FOLDS = 5
+
+[ZONES]
+# BORDER_SHAPE: "rectangular" or "radial"
+BORDER_SHAPE = "radial"
+MEDALLION_RADIUS = 400
+FIELD_MARGIN = 0 # distance from edges to start the border if rectangular
+
+##### COLOURS
+
+# BACKGROUND_COLOR: The background color of the canvas. Can be an SVG color name or hex code.
+BACKGROUND_COLOR = "#130303ff"
+
+# MONOCHROME: If true, draw black on a white background, ignoring zone colors
+MONOCHROME = false
+
+# INVERT_COLOURS: If true, inverts all colors (including background)
+INVERT_COLOURS = false
+
+# Medallion colours
+MEDALLION_BASE = "#800020" # Burgundy
+MEDALLION_ACCENTS = ["#e32636", "#ffbf00", "#191970"]
+
+# Field colours
+FIELD_BASE = "#191970" # Midnight Blue
+FIELD_ACCENTS = ["#4682b4", "#0aff47ff", "#800020"]
+
+# Border colours
+BORDER_BASE = "#ffbf00" # Amber / Gold
+BORDER_ACCENTS = ["#800020", "#191970", "#8b4513"]
+
+
+[LINE_STYLE]
+stroke-width = 10
+stroke-linecap = "square"
+fill = "none"
+opacity = 0.9
+
